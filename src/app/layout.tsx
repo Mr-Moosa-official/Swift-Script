@@ -5,7 +5,7 @@ import AppHeader from '@/components/app/header';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'PDF Notes AI',
+  title: 'Swift Script',
   description: 'Generate concise notes from your PDF documents using AI.',
 };
 
